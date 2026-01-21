@@ -10,13 +10,13 @@ namespace UniqueNumbersPLINQ
 
             if (!System.IO.File.Exists(path))
             {
-                Console.WriteLine("Файл numbers.txt не знайдено");
+                Console.WriteLine("Файл num.txt не знайдено");
                 return;
             }
 
             int result = Logic.CountUnique(path);
 
-            Console.WriteLine($"Кількість унікальних чисел: {result}");
+            Console.WriteLine($"Кількість унікальних значень: {result}");
         }
     }
 }

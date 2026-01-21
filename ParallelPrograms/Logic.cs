@@ -22,6 +22,8 @@ namespace UniqueNumbersPLINQ
     .Select(x => x.value)
     .ToArray();
 
+
+
             // PLINQ
             int uniqueCount = numbers
                 .AsParallel()
